@@ -1,0 +1,6 @@
+{
+  "name": "NovaBlox",
+  "description": "منصة ألعاب ثلاثية الأبعاد مستوحاة من روبلوكس مع أنيميشن R6 أصلي وشات وأفاتار ثلاثي الأبعاد",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
